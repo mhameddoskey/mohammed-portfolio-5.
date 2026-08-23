@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Admin | DATA//AI × LEGNA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="admin-header"><a href="index.html" class="admin-brand"><span>∿</span> DATA//AI <b>× LEGNA</b></a><a class="back-link" href="index.html">View live site ↗</a></header>
+  <main class="admin-shell">
+    <div class="admin-intro"><div><p class="eyebrow">Portfolio control room</p><h1>Update your<br><em>story.</em></h1><p>Edit the content below, save it, and open the live site to see your changes. This static version saves privately in this browser.</p></div><div class="status-card"><span class="status-dot"></span><strong id="save-status">Ready to edit</strong><small>LOCAL CONTENT MODE</small></div></div>
+    <form id="admin-form">
+      <section class="editor-card"><div class="card-heading"><span>01</span><h2>Identity &amp; hero</h2></div><div class="field-grid"><label>Brand<input name="brand" type="text"></label><label>Brand suffix<input name="label" type="text"></label><label class="wide">Eyebrow<input name="eyebrow" type="text"></label><label>Headline prefix<input name="titlePrefix" type="text"></label><label>Headline ending<input name="titleSuffix" type="text"></label><label class="wide">Rotating words <small>Separate with commas</small><input name="rotatingWords" type="text"></label><label class="wide">Professional title<input name="lede" type="text"></label><label class="wide">Hero description<textarea name="heroBody" rows="3"></textarea></label><label>Primary button<input name="primaryCta" type="text"></label><label>Secondary button<input name="secondaryCta" type="text"></label></div></section>
+      <section class="editor-card"><div class="card-heading"><span>02</span><h2>Experience</h2><button class="small-button" id="add-experience" type="button">+ Add role</button></div><div id="experience-editor"></div></section>
+      <section class="editor-card"><div class="card-heading"><span>03</span><h2>Project</h2></div><div class="field-grid"><label>Project label<input name="projectNumber" type="text"></label><label>Project title<input name="projectTitle" type="text"></label><label class="wide">Description<textarea name="projectDescription" rows="2"></textarea></label><label class="wide">Project detail<textarea name="projectDetail" rows="3"></textarea></label><label class="wide">Details <small>One item per line</small><textarea name="projectDetails" rows="4"></textarea></label></div></section>
+      <section class="editor-card"><div class="card-heading"><span>04</span><h2>LEGNA studio</h2></div><div class="field-grid"><label class="wide">Studio introduction<textarea name="legnaIntro" rows="3"></textarea></label><label>Services heading<input name="whatTitle" type="text"></label><label>Process heading<input name="processTitle" type="text"></label><label class="wide">Services description<textarea name="whatBody" rows="3"></textarea></label><label class="wide">Process description<textarea name="processBody" rows="3"></textarea></label><label class="wide">Service tags <small>Separate with commas</small><input name="legnaTags" type="text"></label></div></section>
+      <section class="editor-card"><div class="card-heading"><span>05</span><h2>Skills</h2></div><div class="field-grid"><label class="wide">Core technologies <small>Separate with commas</small><input name="technologies" type="text"></label><label class="wide">Core competencies <small>Separate with commas</small><input name="competencies" type="text"></label></div></section>
+      <section class="editor-card"><div class="card-heading"><span>06</span><h2>Contact</h2></div><div class="field-grid"><label>Email<input name="email" type="email"></label><label>LinkedIn URL<input name="linkedin" type="url"></label><label class="wide">Contact message<textarea name="contactBody" rows="3"></textarea></label></div></section>
+      <div class="admin-actions"><button class="save-button" type="submit">Save changes <span>↗</span></button><button class="outline-button" id="export-data" type="button">Export content</button><label class="outline-button import-button">Import content<input id="import-data" type="file" accept="application/json"></label><button class="outline-button danger" id="reset-data" type="button">Reset defaults</button></div>
+    </form>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>
